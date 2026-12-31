@@ -1,43 +1,37 @@
-# 💫 Hi 👋, I'm Mayank Srivastava
+<div align="center">
 
-**Aspiring Financial Analyst || Data Analyst || B.Com Student from India**
+# Hi 👋, I'm Mayank Srivastava
 
-📍 Gurugram, India · 🎓 B.Com, DPG Degree College (2024–2027)
+### Aspiring Financial & Data Analyst
 
-- 🔭 **I'm currently working on:** Building my finance & data analyst project portfolio
-- 🌱 **I'm currently learning:** Power BI, SQL, Python (Pandas) and Tally Prime
-- 👯 **I'm looking to collaborate on:** Finance dashboards, Excel models and data analysis projects
-- 💬 **Ask me about:** Accounting basics, Excel trackers, ABC analysis, stock levels, EOQ & FIFO
-- 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/mayank-s-14966827b)
-- ⚡ **Fun fact:** Calisthenics athlete in progress and learning Japanese — goal: JLPT N5 to N1 🇯🇵
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Excel+%7C+Power+BI+%7C+SQL+%7C+Python;Financial+Analysis+%7C+Data+Dashboards;B.Com+Student+%7C+Gurugram%2C+India" alt="Typing SVG" />
 
-## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayank-s-14966827b)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maythenics)
+![Profile Views](https://visitcount.itsvg.in/api?id=m4ynksrivastava&icon=1&color=4)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayank-s-14966827b)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maythenics)
+</div>
 
-![](https://visitcount.itsvg.in/api?id=m4ynksrivastava&icon=1&color=4)
+## 🙋 About Me
 
-<div align="center"><img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" /></div>
+- 🎓 B.Com student at **DPG Degree College, Gurugram** (2024–2027)
+- 🔭 Building a **financial & data analyst project portfolio**
+- 🌱 Currently learning **Power BI, SQL, Python (Pandas) and Tally Prime**
+- 💬 Ask me about **accounting basics, Excel trackers, ABC analysis, EOQ & FIFO**
+- ⚡ Calisthenics athlete in progress · Learning Japanese (JLPT N5 → N1) 🇯🇵
 
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=m4ynksrivastava&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-## 💻 Tech Stack:
+## 🛠️ Skills
 
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Tally Prime](https://img.shields.io/badge/Tally_Prime-2E7D32?style=for-the-badge&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 
-> 🌱 Currently learning Power BI, SQL, Python/Pandas and Tally Prime — project repos coming soon.
-
-## 📌 Projects I'm Building
+## 📌 Projects
 
 | Project | Focus |
 |---|---|
@@ -47,17 +41,19 @@
 | Tax Computation Model | Structured income-tax calculation |
 | Data Dashboard | Excel + Power BI KPIs and insights |
 
-## 📊 GitHub Stats:
+## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=m4ynksrivastava&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
 
 ![](https://github-readme-stats.vercel.app/api?username=m4ynksrivastava&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=m4ynksrivastava&theme=dark&hide_border=false&layout=compact)
 ![](https://streak-stats.demolab.com/?user=m4ynksrivastava&theme=dark&hide_border=false)
 
-### ✍️ Random Dev Quote
+![](https://github-profile-trophy.vercel.app/?username=m4ynksrivastava&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+</div>
 
 ---
-<i>Learning in public — one project at a time.</i>
+<div align="center"><i>Learning in public — one project at a time.</i></div>
