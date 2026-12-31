@@ -1,32 +1,30 @@
-<div align="center">
+# 💫 Hi 👋, I'm Mayank Srivastava
 
-# Mayank Srivastava
+**Aspiring Financial Analyst || Data Analyst || B.Com Student from India**
 
-### Aspiring Financial & Data Analyst
+📍 Gurugram, India · 🎓 B.Com, DPG Degree College (2024–2027)
 
-B.Com Student · Gurugram, India · Excel · Power BI · SQL · Python
+- 🔭 **I'm currently working on:** Building my finance & data analyst project portfolio
+- 🌱 **I'm currently learning:** Power BI, SQL, Python (Pandas) and Tally Prime
+- 👯 **I'm looking to collaborate on:** Finance dashboards, Excel models and data analysis projects
+- 💬 **Ask me about:** Accounting basics, Excel trackers, ABC analysis, stock levels, EOQ & FIFO
+- 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/mayank-s-14966827b)
+- ⚡ **Fun fact:** Calisthenics athlete in progress and learning Japanese — goal: JLPT N5 to N1 🇯🇵
 
-<img src="https://www.gitskins.com/api/section/galaxy?username=m4ynksrivastava&theme=midnight" alt="Repo Galaxy" />
+## 🌐 Socials:
 
-**Building my analyst portfolio** — financial statement analysis, budget vs actual, reconciliation, tax models and data dashboards.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayank-s-14966827b)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maythenics)
 
-</div>
+![](https://visitcount.itsvg.in/api?id=m4ynksrivastava&icon=1&color=4)
 
-## ✨ Brightest Stars
+<div align="center"><img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" /></div>
 
-<img src="https://www.gitskins.com/api/section/projects?username=m4ynksrivastava&theme=midnight" alt="Projects" />
+## 🏆 GitHub Trophies
 
-| Project | Focus |
-|---|---|
-| Financial Statement & Ratio Analysis | Profitability, liquidity & efficiency |
-| Budget vs Actual Variance Analysis | Plan vs actual — what changed and why |
-| Reconciliation & Matching | Audit-style account checking |
-| Tax Computation Model | Structured income-tax calculation |
-| Data Dashboard | Excel + Power BI KPIs and insights |
+![](https://github-profile-trophy.vercel.app/?username=m4ynksrivastava&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-## 🧪 Elements
-
-<img src="https://www.gitskins.com/api/section/stack?username=m4ynksrivastava&theme=midnight" alt="Tech stack" />
+## 💻 Tech Stack:
 
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -37,15 +35,29 @@ B.Com Student · Gurugram, India · Excel · Power BI · SQL · Python
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
-> 🌱 Currently learning Power BI, SQL, Python/Pandas and Tally Prime.
+> 🌱 Currently learning Power BI, SQL, Python/Pandas and Tally Prime — project repos coming soon.
 
-## 📡 Transmission
+## 📌 Projects I'm Building
 
-<img src="https://www.gitskins.com/api/section/social?username=m4ynksrivastava&theme=midnight" alt="Social" />
+| Project | Focus |
+|---|---|
+| Financial Statement & Ratio Analysis | Profitability, liquidity & efficiency ratios |
+| Budget vs Actual Variance Analysis | Plan vs actual — what changed and why |
+| Reconciliation & Matching | Audit-style account checking |
+| Tax Computation Model | Structured income-tax calculation |
+| Data Dashboard | Excel + Power BI KPIs and insights |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayank-s-14966827b)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maythenics)
+## 📊 GitHub Stats:
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=m4ynksrivastava&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+![](https://github-readme-stats.vercel.app/api?username=m4ynksrivastava&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+
+![](https://streak-stats.demolab.com/?user=m4ynksrivastava&theme=dark&hide_border=false)
+
+### ✍️ Random Dev Quote
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-
-<div align="center"><i>Mayank Srivastava · Repo galaxy generated with GitSkins style</i></div>
+<i>Learning in public — one project at a time.</i>
