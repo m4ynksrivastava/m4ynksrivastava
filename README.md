@@ -16,13 +16,13 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayank-s-14966827b)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maythenics)
 
-![](https://visitcount.itsvg.in/api?id=m4ynksrivastava-commits&icon=1&color=4)
+![](https://visitcount.itsvg.in/api?id=m4ynksrivastava&icon=1&color=4)
 
 <div align="center"><img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" /></div>
 
 ## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=m4ynksrivastava-commits&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=m4ynksrivastava&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
 ## 💻 Tech Stack:
 
@@ -49,11 +49,11 @@
 
 ## 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=m4ynksrivastava-commits&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=m4ynksrivastava&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-![](https://github-readme-stats.vercel.app/api?username=m4ynksrivastava-commits&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![](https://github-readme-stats.vercel.app/api?username=m4ynksrivastava&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
 
-![](https://streak-stats.demolab.com/?user=m4ynksrivastava-commits&theme=dark&hide_border=false)
+![](https://streak-stats.demolab.com/?user=m4ynksrivastava&theme=dark&hide_border=false)
 
 ### ✍️ Random Dev Quote
 
